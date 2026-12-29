@@ -21,8 +21,8 @@ st.write("Disukai berarti minimal 80% ulasan positif. Data latih berasal dari to
 st.caption(f"Model: {b['name']} | AUC uji: {b['test']['AUC']:.3f} | Balanced accuracy: {b['test']['Balanced Acc']:.3f}")
 
 left, right = st.columns(2)
-price = left.number_input("Harga (GBP)", 0.0, 100.0, 7.0)
-achievements = right.number_input("Jumlah achievement", 0, 5000, 10)
+price = left.number_input("Harga (GBP)", 0.0, 210.0, 7.0)
+achievements = right.number_input("Jumlah achievement", 0, 10000, 10)
 age = left.selectbox("Batas usia", [0, 3, 7, 12, 16, 18])
 release = right.date_input("Tanggal rilis", date(2019, 1, 1), date(1997, 1, 1), date(2019, 12, 31))
 platforms = st.multiselect("Platform", opt["platforms"], default=["windows"])
